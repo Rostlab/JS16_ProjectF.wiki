@@ -18,3 +18,4 @@ Build variables:
 Serve variables:  
 * Twitter: `access_token`, `access_token_secret`, `consumer_key`, `consumer_secret`  
 * `MONGODB = 'mongodb://localhost/sentiments'` *MongoDB url - Pattern:* `mongodb://<user>:<pass>@<server>/<db>` 
+* `api_token_A` <= Token for API of Project A
